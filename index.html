@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Consistency, Not Talent</title>
+
+  <meta
+    name="description"
+    content="Week 03 AI Fluency assignment exploring visual identity, design consistency, AI image judgment, and portfolio presentation."
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0f;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid #24242c;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    nav a {
+      color: #aaa;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      padding: 120px 0 90px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.8rem;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 8vw, 6rem);
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+      margin-bottom: 28px;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 1.15rem;
+      max-width: 680px;
+    }
+
+    section {
+      padding: 90px 0;
+      border-top: 1px solid #24242c;
+    }
+
+    h2 {
+      font-size: 2.3rem;
+      margin-bottom: 18px;
+      letter-spacing: -0.03em;
+    }
+
+    .section-intro {
+      color: #999;
+      max-width: 650px;
+      margin-bottom: 45px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #121218;
+      border: 1px solid #24242c;
+      border-radius: 18px;
+      padding: 28px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #999;
+    }
+
+    .principles {
+      display: grid;
+      gap: 14px;
+    }
+
+    .principle {
+      padding: 22px;
+      border-left: 2px solid #fff;
+      background: #121218;
+    }
+
+    .principle strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .principle span {
+      color: #999;
+    }
+
+    .project-placeholder {
+      min-height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #18181f;
+      border-radius: 14px;
+      color: #777;
+      margin-bottom: 20px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .comparison > div {
+      padding: 28px;
+      border-radius: 18px;
+      background: #121218;
+      border: 1px solid #24242c;
+    }
+
+    .comparison p {
+      color: #999;
+      margin-top: 10px;
+    }
+
+    .quote {
+      font-size: 2rem;
+      line-height: 1.2;
+      max-width: 800px;
+    }
+
+    footer {
+      padding: 50px 0;
+      color: #777;
+      border-top: 1px solid #24242c;
+    }
+
+    @media (max-width: 700px) {
+      .grid,
+      .comparison {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 80px;
+      }
+
+      h1 {
+        font-size: 3.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Consistency, Not Talent</div>
+
+        <div>
+          <a href="#identity">Identity</a>
+          &nbsp;&nbsp;
+          <a href="#projects">Projects</a>
+          &nbsp;&nbsp;
+          <a href="#experiments">Experiments</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="container">
+      <section class="hero">
+        <div class="eyebrow">AI Fluency · Week 03</div>
+
+        <h1>Design should frame the work.</h1>
+
+        <p>
+          A visual identity experiment focused on consistency,
+          intentional design decisions, and judging AI-generated
+          visuals by how well they support real work.
+        </p>
+      </section>
+
+      <section id="identity">
+        <h2>Visual Identity</h2>
+
+        <p class="section-intro">
+          A simple visual system designed to create consistency
+          without allowing the interface to overpower the projects.
+        </p>
+
+        <div class="grid">
+
+          <div class="card">
+            <h3>Typography</h3>
+            <p>
+              A clean sans-serif system with strong hierarchy
+              between headings, body text, and supporting information.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Color</h3>
+            <p>
+              A restrained dark palette keeps attention on project
+              screenshots and meaningful content.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Spacing</h3>
+            <p>
+              Consistent spacing creates rhythm and makes the
+              interface feel intentional.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Components</h3>
+            <p>
+              Cards, navigation, sections, and content blocks use
+              consistent visual rules.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section>
+        <h2>Design Principles</h2>
+
+        <p class="section-intro">
+          The goal is not to make the most visually impressive
+          interface. The goal is to make the work easier to understand.
+        </p>
+
+        <div class="principles">
+
+          <div class="principle">
+            <strong>Consistency over decoration</strong>
+            <span>
+              Repeated visual rules create a stronger experience
+              than random effects.
+            </span>
+          </div>
+
+          <div class="principle">
+            <strong>Frame, not upstage</strong>
+            <span>
+              The portfolio design supports the projects instead
+              of competing with them.
+            </span>
+          </div>
+
+          <div class="principle">
+            <strong>Real proof beats artificial polish</strong>
+            <span>
+              A real project screenshot can communicate more value
+              than a beautiful generated image.
+            </span>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Projects</h2>
+
+        <p class="section-intro">
+          Real project screenshots are used whenever they provide
+          stronger evidence than generated visuals.
+        </p>
+
+        <div class="grid">
+
+          <div class="card">
+            <div class="project-placeholder">
+              Add your project screenshot here
+            </div>
+
+            <h3>Project 01</h3>
+
+            <p>
+              Replace this section with one of your real projects.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="project-placeholder">
+              Add your project screenshot here
+            </div>
+
+            <h3>Project 02</h3>
+
+            <p>
+              Replace this section with another real project.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="experiments">
+        <h2>AI Image Judgment</h2>
+
+        <p class="section-intro">
+          AI can generate many images quickly. The important skill
+          is deciding which images actually serve the purpose.
+        </p>
+
+        <div class="comparison">
+
+          <div>
+            <h3>Rejected</h3>
+
+            <p>
+              Visually attractive images that distracted from the
+              portfolio or did not provide meaningful proof.
+            </p>
+          </div>
+
+          <div>
+            <h3>Selected</h3>
+
+            <p>
+              Visuals that matched the identity and supported the
+              content without becoming the focus.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section>
+        <p class="quote">
+          “The best portfolio design is not the one people remember.
+          It is the one that helps them remember your work.”
+        </p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      AI Fluency · Week 03 · Consistency, Not Talent
+    </div>
+  </footer>
+
+</body>
+</html>

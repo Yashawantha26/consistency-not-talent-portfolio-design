@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./3d-sneaker-configurator_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3d-sneaker-configurator</title>
+  <style type="text/css" data-vite-dev-id="C:/Users/chari/Documents/3d-sneaker-configurator/src/index.css">* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #08080a;
+  color: white;
+}
+
+button {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 65% 35%,
+      rgba(90, 70, 255, 0.18),
+      transparent 35%
+    ),
+    #08080a;
+}
+
+.topbar {
+  height: 70px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.topbar strong {
+  letter-spacing: 2px;
+}
+
+.topbar span {
+  font-size: 12px;
+  opacity: 0.5;
+  letter-spacing: 2px;
+}
+
+.hero {
+  min-height: calc(100vh - 70px);
+  display: grid;
+  grid-template-columns: 0.75fr 1.5fr 0.65fr;
+  align-items: center;
+  gap: 10px;
+  padding: 30px;
+}
+
+.hero-content {
+  padding: 30px;
+  z-index: 2;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  opacity: 0.5;
+}
+
+h1 {
+  font-size: clamp(50px, 6vw, 85px);
+  line-height: 0.92;
+  margin: 20px 0;
+}
+
+h1 span {
+  display: block;
+  opacity: 0.5;
+}
+
+.description {
+  max-width: 400px;
+  line-height: 1.7;
+  opacity: 0.6;
+}
+
+.scene-container {
+  width: 100%;
+  height: 650px;
+}
+
+.controls {
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+}
+
+.controls-header p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  opacity: 0.5;
+  margin: 0;
+}
+
+.controls-header h2 {
+  margin: 8px 0 30px;
+}
+
+.control-group {
+  margin-bottom: 30px;
+}
+
+.control-group label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.color-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.color-button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.color-button.active {
+  border-color: white;
+  transform: scale(1.12);
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.toggle {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: white;
+  border-radius: 20px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.toggle.on {
+  background: white;
+  color: black;
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-content {
+    grid-column: 1 / -1;
+  }
+
+  .scene-container {
+    height: 500px;
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    padding: 0 20px;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .hero-content {
+    padding: 20px 5px;
+  }
+
+  .scene-container {
+    height: 420px;
+  }
+
+  .controls {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 55px;
+  }
+}</style></head>
+  <body>
+    <div id="root"><main class="app"><header class="topbar"><strong>YASHU 3D LAB</strong><span>FE-AA2</span></header><section class="hero"><div class="hero-content"><p class="eyebrow">INTERACTIVE 3D EXPERIENCE</p><h1>Design Your<span>Sneaker.</span></h1><p class="description">Rotate, customize and explore a real-time 3D product experience directly in your browser.</p></div><div class="scene-container"><div style="position: relative; width: 100%; height: 100%; overflow: hidden; pointer-events: auto; touch-action: none;"><div style="width: 100%; height: 100%;"><canvas data-engine="three.js r185" width="892" height="812" style="display: block; width: 713.775px; height: 650px;"></canvas></div></div></div><aside class="controls"><div class="controls-header"><p>CONFIGURATOR</p><h2>Customize</h2></div><div class="control-group"><label>Upper</label><div class="color-options"><button class="color-button " aria-label="Set upper color #111111" style="background-color: rgb(17, 17, 17);"></button><button class="color-button " aria-label="Set upper color #ffffff" style="background-color: rgb(255, 255, 255);"></button><button class="color-button active" aria-label="Set upper color #2563eb" style="background-color: rgb(37, 99, 235);"></button><button class="color-button " aria-label="Set upper color #dc2626" style="background-color: rgb(220, 38, 38);"></button><button class="color-button " aria-label="Set upper color #16a34a" style="background-color: rgb(22, 163, 74);"></button></div></div><div class="control-group"><label>Sole</label><div class="color-options"><button class="color-button active" aria-label="Set sole color #ffffff" style="background-color: rgb(255, 255, 255);"></button><button class="color-button " aria-label="Set sole color #111111" style="background-color: rgb(17, 17, 17);"></button><button class="color-button " aria-label="Set sole color #d6c7a1" style="background-color: rgb(214, 199, 161);"></button></div></div><div class="toggle-row"><span>Auto Rotate</span><button class="toggle on">ON</button></div><div class="toggle-row"><span>Wireframe</span><button class="toggle on">ON</button></div></aside></section></main></div>
+    <script type="module" src="./3d-sneaker-configurator_files/main.jsx"></script>
+  
+
+</body></html>
